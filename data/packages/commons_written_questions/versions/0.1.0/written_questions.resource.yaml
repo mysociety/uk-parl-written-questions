@@ -1,7 +1,7 @@
 title: Written question
 description: Republishing WQs since 2023-09
 custom:
-  row_count: 216064
+  row_count: 216585
 path: written_questions.parquet
 name: written_questions
 profile: data-resource
@@ -181,7 +181,7 @@ schema:
     description: The heading of the question
     constraints:
       unique: false
-    example: ' Department of Health and Social Care and Food Standards Agency: Finance'
+    example: ''
   - name: attachments
     type: any
     description: List of attachments to the answer
@@ -213,4 +213,4 @@ schema:
       unique: true
     example:
       https://questions-statements.parliament.uk/written-questions/detail/2023-09-01/195613/
-hash: b47419d04d924a7cf0b47472f3251543
+hash: 7e5b28d928bba48f2a2b4d9d9e7f34f2

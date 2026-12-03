@@ -34,17 +34,17 @@ schema:
     constraints:
       unique: false
       enum:
-      - '2026-09-04'
-      - '2026-11-03'
-    example: '2026-09-04'
+      - '2026-09-05'
+      - '2026-11-04'
+    example: '2026-09-05'
   - name: period_end
     type: string
     description: Last tabling date included, in ISO YYYY-MM-DD format.
     constraints:
       unique: false
       enum:
-      - '2026-12-02'
-    example: '2026-12-02'
+      - '2026-12-03'
+    example: '2026-12-03'
   - name: as_of_date
     type: string
     description: Date at which answers and overdue status are assessed, in ISO
@@ -52,8 +52,8 @@ schema:
     constraints:
       unique: false
       enum:
-      - '2026-12-02'
-    example: '2026-12-02'
+      - '2026-12-03'
+    example: '2026-12-03'
   - name: department_id
     type: number
     description: Parliament answering body ID; empty for the constructed
@@ -105,7 +105,7 @@ schema:
       deadline on or after the assessment date.
     constraints:
       unique: false
-    example: '0'
+    example: '1'
   - name: waiting_overdue
     type: integer
     description: Received questions without a substantive answer and with a
@@ -113,4 +113,4 @@ schema:
     constraints:
       unique: false
     example: '0'
-hash: 80bcdd33a2b54cf9d045817badeaee5c
+hash: c5982a9513fd02b767f0090d00e2fae1

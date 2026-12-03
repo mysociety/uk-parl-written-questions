@@ -1,7 +1,7 @@
 title: Written questions with interests declared
 description: Republishing WQs since 2023-09 with interest declared
 custom:
-  row_count: 2241
+  row_count: 2248
 path: written_questions_interests.parquet
 name: written_questions_interests
 profile: data-resource
@@ -181,7 +181,7 @@ schema:
     description: The heading of the question
     constraints:
       unique: false
-    example: 'A10: Ely and East Cambridgeshire'
+    example: ''
   - name: attachments
     type: any
     description: List of attachments to the answer
@@ -213,4 +213,4 @@ schema:
       unique: true
     example:
       https://questions-statements.parliament.uk/written-questions/detail/2023-09-01/195760/
-hash: 7c57f5750fa0716c7258ccea88805deb
+hash: b35512f9e9af515a38887fa4bb01e9e3
