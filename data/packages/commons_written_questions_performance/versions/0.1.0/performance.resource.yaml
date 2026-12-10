@@ -2,7 +2,7 @@ title: Rolling written question performance
 description: Government department counts for 30- and 90-day tabling cohorts,
   assessed using substantive answers available in the source cache.
 custom:
-  row_count: 92
+  row_count: 88
 name: performance
 type: table
 path: performance.parquet
@@ -34,17 +34,17 @@ schema:
     constraints:
       unique: false
       enum:
-      - '2026-09-11'
-      - '2026-11-10'
-    example: '2026-09-11'
+      - '2026-09-12'
+      - '2026-11-11'
+    example: '2026-09-12'
   - name: period_end
     type: string
     description: Last tabling date included, in ISO YYYY-MM-DD format.
     constraints:
       unique: false
       enum:
-      - '2026-12-09'
-    example: '2026-12-09'
+      - '2026-12-10'
+    example: '2026-12-10'
   - name: as_of_date
     type: string
     description: Date at which answers and overdue status are assessed, in ISO
@@ -52,8 +52,8 @@ schema:
     constraints:
       unique: false
       enum:
-      - '2026-12-09'
-    example: '2026-12-09'
+      - '2026-12-10'
+    example: '2026-12-10'
   - name: department_id
     type: number
     description: Parliament answering body ID; empty for the constructed
@@ -82,14 +82,14 @@ schema:
     description: Number of eligible questions tabled within the window.
     constraints:
       unique: false
-    example: '0'
+    example: '1'
   - name: answered_count
     type: integer
     description: Received questions with a substantive answer by the assessment
       date; excludes holding answers.
     constraints:
       unique: false
-    example: '0'
+    example: '1'
   - name: answered_on_time
     type: integer
     description: Subset of answered_count answered by the named date, or within
@@ -113,4 +113,4 @@ schema:
     constraints:
       unique: false
     example: '0'
-hash: 6b5359ed031ee12624e1f9deb3a97704
+hash: 3c16c41fa8746eef217d41f9958fff9c
