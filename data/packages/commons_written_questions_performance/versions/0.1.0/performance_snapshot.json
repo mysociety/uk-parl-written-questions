@@ -1,208 +1,208 @@
 {
-  "as_of_date": "2026-12-11",
-  "source_refreshed_at": "2026-12-11T00:35:17.713720Z",
+  "as_of_date": "2026-12-12",
+  "source_refreshed_at": "2026-12-12T00:36:15.185768Z",
   "rows": [
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": null,
       "department": "all",
       "type": "ordinary",
-      "received_count": 7486,
-      "answered_count": 4910,
-      "answered_on_time": 4278,
-      "waiting_within_allowed_period": 2122,
-      "waiting_overdue": 454
+      "received_count": 7354,
+      "answered_count": 4857,
+      "answered_on_time": 4208,
+      "waiting_within_allowed_period": 2058,
+      "waiting_overdue": 439
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 88,
       "department": "Attorney General's Office",
       "type": "ordinary",
-      "received_count": 16,
+      "received_count": 18,
       "answered_count": 11,
       "answered_on_time": 7,
-      "waiting_within_allowed_period": 3,
+      "waiting_within_allowed_period": 5,
       "waiting_overdue": 2
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 53,
       "department": "Cabinet Office",
       "type": "ordinary",
-      "received_count": 381,
-      "answered_count": 217,
+      "received_count": 391,
+      "answered_count": 251,
       "answered_on_time": 169,
-      "waiting_within_allowed_period": 83,
-      "waiting_overdue": 81
+      "waiting_within_allowed_period": 93,
+      "waiting_overdue": 47
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 220,
       "department": "Department for Business, Innovation, Science and Trade",
       "type": "ordinary",
-      "received_count": 442,
-      "answered_count": 313,
-      "answered_on_time": 287,
+      "received_count": 416,
+      "answered_count": 292,
+      "answered_on_time": 271,
       "waiting_within_allowed_period": 119,
-      "waiting_overdue": 10
+      "waiting_overdue": 5
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 10,
       "department": "Department for Digital, Culture, Media and Sport",
       "type": "ordinary",
-      "received_count": 349,
-      "answered_count": 201,
-      "answered_on_time": 132,
-      "waiting_within_allowed_period": 95,
-      "waiting_overdue": 53
+      "received_count": 355,
+      "answered_count": 195,
+      "answered_on_time": 124,
+      "waiting_within_allowed_period": 109,
+      "waiting_overdue": 51
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 60,
       "department": "Department for Education",
       "type": "ordinary",
-      "received_count": 472,
-      "answered_count": 255,
-      "answered_on_time": 223,
-      "waiting_within_allowed_period": 169,
-      "waiting_overdue": 48
+      "received_count": 458,
+      "answered_count": 264,
+      "answered_on_time": 235,
+      "waiting_within_allowed_period": 147,
+      "waiting_overdue": 47
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 215,
       "department": "Department for Energy Security and Net Zero",
       "type": "ordinary",
-      "received_count": 286,
-      "answered_count": 187,
-      "answered_on_time": 187,
-      "waiting_within_allowed_period": 99,
+      "received_count": 290,
+      "answered_count": 192,
+      "answered_on_time": 192,
+      "waiting_within_allowed_period": 98,
       "waiting_overdue": 0
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 13,
       "department": "Department for Environment, Food and Rural Affairs",
       "type": "ordinary",
-      "received_count": 584,
-      "answered_count": 402,
-      "answered_on_time": 360,
-      "waiting_within_allowed_period": 166,
-      "waiting_overdue": 16
+      "received_count": 571,
+      "answered_count": 377,
+      "answered_on_time": 337,
+      "waiting_within_allowed_period": 169,
+      "waiting_overdue": 25
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 27,
       "department": "Department for Transport",
       "type": "ordinary",
-      "received_count": 394,
-      "answered_count": 243,
-      "answered_on_time": 210,
-      "waiting_within_allowed_period": 121,
-      "waiting_overdue": 30
+      "received_count": 372,
+      "answered_count": 218,
+      "answered_on_time": 194,
+      "waiting_within_allowed_period": 113,
+      "waiting_overdue": 41
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 29,
       "department": "Department for Work and Pensions",
       "type": "ordinary",
       "received_count": 335,
-      "answered_count": 260,
-      "answered_on_time": 223,
-      "waiting_within_allowed_period": 74,
+      "answered_count": 261,
+      "answered_on_time": 231,
+      "waiting_within_allowed_period": 73,
       "waiting_overdue": 1
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 17,
       "department": "Department of Health and Social Care",
       "type": "ordinary",
-      "received_count": 997,
-      "answered_count": 744,
-      "answered_on_time": 692,
-      "waiting_within_allowed_period": 229,
-      "waiting_overdue": 24
+      "received_count": 979,
+      "answered_count": 721,
+      "answered_on_time": 680,
+      "waiting_within_allowed_period": 226,
+      "waiting_overdue": 32
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 208,
       "department": "Foreign, Commonwealth and Development Office",
       "type": "ordinary",
-      "received_count": 365,
-      "answered_count": 256,
-      "answered_on_time": 214,
-      "waiting_within_allowed_period": 109,
-      "waiting_overdue": 0
+      "received_count": 366,
+      "answered_count": 243,
+      "answered_on_time": 201,
+      "waiting_within_allowed_period": 120,
+      "waiting_overdue": 3
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 1,
       "department": "Home Office",
       "type": "ordinary",
-      "received_count": 730,
-      "answered_count": 478,
-      "answered_on_time": 407,
-      "waiting_within_allowed_period": 223,
-      "waiting_overdue": 29
+      "received_count": 712,
+      "answered_count": 487,
+      "answered_on_time": 408,
+      "waiting_within_allowed_period": 208,
+      "waiting_overdue": 17
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 34,
       "department": "Leader of the House",
       "type": "ordinary",
@@ -215,149 +215,149 @@
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 11,
       "department": "Ministry of Defence",
       "type": "ordinary",
-      "received_count": 711,
-      "answered_count": 451,
-      "answered_on_time": 408,
-      "waiting_within_allowed_period": 232,
-      "waiting_overdue": 28
+      "received_count": 706,
+      "answered_count": 440,
+      "answered_on_time": 396,
+      "waiting_within_allowed_period": 225,
+      "waiting_overdue": 41
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 7,
       "department": "Ministry of Housing, Communities and Local Government",
       "type": "ordinary",
-      "received_count": 593,
-      "answered_count": 366,
-      "answered_on_time": 292,
-      "waiting_within_allowed_period": 149,
-      "waiting_overdue": 78
+      "received_count": 585,
+      "answered_count": 399,
+      "answered_on_time": 310,
+      "waiting_within_allowed_period": 114,
+      "waiting_overdue": 72
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 54,
       "department": "Ministry of Justice",
       "type": "ordinary",
-      "received_count": 299,
-      "answered_count": 205,
-      "answered_on_time": 179,
-      "waiting_within_allowed_period": 87,
-      "waiting_overdue": 7
+      "received_count": 281,
+      "answered_count": 187,
+      "answered_on_time": 161,
+      "waiting_within_allowed_period": 89,
+      "waiting_overdue": 5
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 21,
       "department": "Northern Ireland Office",
       "type": "ordinary",
-      "received_count": 28,
-      "answered_count": 21,
-      "answered_on_time": 14,
-      "waiting_within_allowed_period": 5,
-      "waiting_overdue": 2
+      "received_count": 27,
+      "answered_count": 20,
+      "answered_on_time": 13,
+      "waiting_within_allowed_period": 3,
+      "waiting_overdue": 4
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 2,
       "department": "Scotland Office",
       "type": "ordinary",
-      "received_count": 24,
-      "answered_count": 18,
-      "answered_on_time": 3,
+      "received_count": 19,
+      "answered_count": 13,
+      "answered_on_time": 5,
       "waiting_within_allowed_period": 5,
       "waiting_overdue": 1
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 14,
       "department": "Treasury",
       "type": "ordinary",
-      "received_count": 406,
-      "answered_count": 264,
-      "answered_on_time": 257,
-      "waiting_within_allowed_period": 137,
-      "waiting_overdue": 5
+      "received_count": 402,
+      "answered_count": 268,
+      "answered_on_time": 262,
+      "waiting_within_allowed_period": 125,
+      "waiting_overdue": 9
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 28,
       "department": "Wales Office",
       "type": "ordinary",
-      "received_count": 10,
-      "answered_count": 10,
-      "answered_on_time": 9,
-      "waiting_within_allowed_period": 0,
+      "received_count": 11,
+      "answered_count": 8,
+      "answered_on_time": 7,
+      "waiting_within_allowed_period": 3,
       "waiting_overdue": 0
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 31,
       "department": "Women and Equalities",
       "type": "ordinary",
-      "received_count": 57,
-      "answered_count": 3,
+      "received_count": 53,
+      "answered_count": 5,
       "answered_on_time": 0,
-      "waiting_within_allowed_period": 15,
-      "waiting_overdue": 39
+      "waiting_within_allowed_period": 12,
+      "waiting_overdue": 36
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": null,
       "department": "all",
       "type": "priority",
-      "received_count": 1952,
-      "answered_count": 1496,
-      "answered_on_time": 1105,
-      "waiting_within_allowed_period": 285,
-      "waiting_overdue": 171
+      "received_count": 1923,
+      "answered_count": 1436,
+      "answered_on_time": 1045,
+      "waiting_within_allowed_period": 352,
+      "waiting_overdue": 135
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 88,
       "department": "Attorney General's Office",
       "type": "priority",
-      "received_count": 18,
-      "answered_count": 16,
+      "received_count": 10,
+      "answered_count": 8,
       "answered_on_time": 1,
       "waiting_within_allowed_period": 2,
       "waiting_overdue": 0
@@ -365,174 +365,174 @@
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 53,
       "department": "Cabinet Office",
       "type": "priority",
-      "received_count": 155,
-      "answered_count": 86,
-      "answered_on_time": 48,
-      "waiting_within_allowed_period": 26,
-      "waiting_overdue": 43
+      "received_count": 147,
+      "answered_count": 96,
+      "answered_on_time": 40,
+      "waiting_within_allowed_period": 30,
+      "waiting_overdue": 21
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 220,
       "department": "Department for Business, Innovation, Science and Trade",
       "type": "priority",
-      "received_count": 107,
-      "answered_count": 90,
-      "answered_on_time": 79,
-      "waiting_within_allowed_period": 13,
+      "received_count": 101,
+      "answered_count": 83,
+      "answered_on_time": 73,
+      "waiting_within_allowed_period": 14,
       "waiting_overdue": 4
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 10,
       "department": "Department for Digital, Culture, Media and Sport",
       "type": "priority",
-      "received_count": 74,
-      "answered_count": 43,
-      "answered_on_time": 26,
-      "waiting_within_allowed_period": 16,
-      "waiting_overdue": 15
-    },
-    {
-      "period_type": "rolling",
-      "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
-      "department_id": 60,
-      "department": "Department for Education",
-      "type": "priority",
-      "received_count": 99,
-      "answered_count": 59,
-      "answered_on_time": 53,
+      "received_count": 80,
+      "answered_count": 50,
+      "answered_on_time": 25,
       "waiting_within_allowed_period": 23,
-      "waiting_overdue": 17
-    },
-    {
-      "period_type": "rolling",
-      "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
-      "department_id": 215,
-      "department": "Department for Energy Security and Net Zero",
-      "type": "priority",
-      "received_count": 58,
-      "answered_count": 41,
-      "answered_on_time": 41,
-      "waiting_within_allowed_period": 17,
-      "waiting_overdue": 0
-    },
-    {
-      "period_type": "rolling",
-      "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
-      "department_id": 13,
-      "department": "Department for Environment, Food and Rural Affairs",
-      "type": "priority",
-      "received_count": 150,
-      "answered_count": 119,
-      "answered_on_time": 70,
-      "waiting_within_allowed_period": 24,
       "waiting_overdue": 7
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
+      "department_id": 60,
+      "department": "Department for Education",
+      "type": "priority",
+      "received_count": 100,
+      "answered_count": 58,
+      "answered_on_time": 52,
+      "waiting_within_allowed_period": 25,
+      "waiting_overdue": 17
+    },
+    {
+      "period_type": "rolling",
+      "period": "last_30_days",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
+      "department_id": 215,
+      "department": "Department for Energy Security and Net Zero",
+      "type": "priority",
+      "received_count": 59,
+      "answered_count": 41,
+      "answered_on_time": 41,
+      "waiting_within_allowed_period": 18,
+      "waiting_overdue": 0
+    },
+    {
+      "period_type": "rolling",
+      "period": "last_30_days",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
+      "department_id": 13,
+      "department": "Department for Environment, Food and Rural Affairs",
+      "type": "priority",
+      "received_count": 150,
+      "answered_count": 116,
+      "answered_on_time": 70,
+      "waiting_within_allowed_period": 27,
+      "waiting_overdue": 7
+    },
+    {
+      "period_type": "rolling",
+      "period": "last_30_days",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 27,
       "department": "Department for Transport",
       "type": "priority",
-      "received_count": 165,
-      "answered_count": 118,
-      "answered_on_time": 75,
+      "received_count": 157,
+      "answered_count": 112,
+      "answered_on_time": 72,
       "waiting_within_allowed_period": 10,
-      "waiting_overdue": 37
+      "waiting_overdue": 35
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 29,
       "department": "Department for Work and Pensions",
       "type": "priority",
-      "received_count": 84,
-      "answered_count": 70,
+      "received_count": 90,
+      "answered_count": 69,
       "answered_on_time": 51,
-      "waiting_within_allowed_period": 12,
-      "waiting_overdue": 2
+      "waiting_within_allowed_period": 20,
+      "waiting_overdue": 1
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 17,
       "department": "Department of Health and Social Care",
       "type": "priority",
-      "received_count": 230,
-      "answered_count": 196,
-      "answered_on_time": 158,
-      "waiting_within_allowed_period": 21,
-      "waiting_overdue": 13
+      "received_count": 222,
+      "answered_count": 184,
+      "answered_on_time": 144,
+      "waiting_within_allowed_period": 27,
+      "waiting_overdue": 11
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 208,
       "department": "Foreign, Commonwealth and Development Office",
       "type": "priority",
       "received_count": 86,
-      "answered_count": 78,
-      "answered_on_time": 62,
-      "waiting_within_allowed_period": 6,
+      "answered_count": 76,
+      "answered_on_time": 61,
+      "waiting_within_allowed_period": 8,
       "waiting_overdue": 2
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 1,
       "department": "Home Office",
       "type": "priority",
-      "received_count": 169,
-      "answered_count": 129,
-      "answered_on_time": 103,
-      "waiting_within_allowed_period": 36,
-      "waiting_overdue": 4
+      "received_count": 177,
+      "answered_count": 126,
+      "answered_on_time": 102,
+      "waiting_within_allowed_period": 48,
+      "waiting_overdue": 3
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 34,
       "department": "Leader of the House",
       "type": "priority",
@@ -545,54 +545,54 @@
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 11,
       "department": "Ministry of Defence",
       "type": "priority",
-      "received_count": 157,
-      "answered_count": 130,
-      "answered_on_time": 100,
-      "waiting_within_allowed_period": 17,
+      "received_count": 153,
+      "answered_count": 122,
+      "answered_on_time": 95,
+      "waiting_within_allowed_period": 21,
       "waiting_overdue": 10
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 7,
       "department": "Ministry of Housing, Communities and Local Government",
       "type": "priority",
-      "received_count": 134,
-      "answered_count": 99,
-      "answered_on_time": 45,
-      "waiting_within_allowed_period": 25,
+      "received_count": 132,
+      "answered_count": 91,
+      "answered_on_time": 42,
+      "waiting_within_allowed_period": 31,
       "waiting_overdue": 10
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 54,
       "department": "Ministry of Justice",
       "type": "priority",
-      "received_count": 118,
-      "answered_count": 99,
-      "answered_on_time": 89,
-      "waiting_within_allowed_period": 17,
+      "received_count": 116,
+      "answered_count": 92,
+      "answered_on_time": 82,
+      "waiting_within_allowed_period": 22,
       "waiting_overdue": 2
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 21,
       "department": "Northern Ireland Office",
       "type": "priority",
@@ -605,9 +605,9 @@
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 2,
       "department": "Scotland Office",
       "type": "priority",
@@ -620,24 +620,24 @@
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 14,
       "department": "Treasury",
       "type": "priority",
-      "received_count": 104,
-      "answered_count": 88,
-      "answered_on_time": 79,
-      "waiting_within_allowed_period": 15,
+      "received_count": 97,
+      "answered_count": 77,
+      "answered_on_time": 69,
+      "waiting_within_allowed_period": 19,
       "waiting_overdue": 1
     },
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 28,
       "department": "Wales Office",
       "type": "priority",
@@ -650,219 +650,219 @@
     {
       "period_type": "rolling",
       "period": "last_30_days",
-      "period_start": "2026-11-12",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-11-13",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 31,
       "department": "Women and Equalities",
       "type": "priority",
-      "received_count": 7,
+      "received_count": 9,
       "answered_count": 2,
       "answered_on_time": 0,
-      "waiting_within_allowed_period": 1,
+      "waiting_within_allowed_period": 3,
       "waiting_overdue": 4
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": null,
       "department": "all",
       "type": "ordinary",
-      "received_count": 18324,
-      "answered_count": 15600,
-      "answered_on_time": 12648,
-      "waiting_within_allowed_period": 2122,
-      "waiting_overdue": 602
+      "received_count": 18519,
+      "answered_count": 15862,
+      "answered_on_time": 12814,
+      "waiting_within_allowed_period": 2058,
+      "waiting_overdue": 599
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 88,
       "department": "Attorney General's Office",
       "type": "ordinary",
-      "received_count": 65,
+      "received_count": 67,
       "answered_count": 59,
       "answered_on_time": 40,
-      "waiting_within_allowed_period": 3,
+      "waiting_within_allowed_period": 5,
       "waiting_overdue": 3
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 53,
       "department": "Cabinet Office",
       "type": "ordinary",
-      "received_count": 1018,
-      "answered_count": 812,
-      "answered_on_time": 318,
-      "waiting_within_allowed_period": 83,
-      "waiting_overdue": 123
+      "received_count": 1035,
+      "answered_count": 856,
+      "answered_on_time": 320,
+      "waiting_within_allowed_period": 93,
+      "waiting_overdue": 86
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 220,
       "department": "Department for Business, Innovation, Science and Trade",
       "type": "ordinary",
-      "received_count": 1142,
-      "answered_count": 1012,
-      "answered_on_time": 895,
+      "received_count": 1144,
+      "answered_count": 1020,
+      "answered_on_time": 897,
       "waiting_within_allowed_period": 119,
-      "waiting_overdue": 11
+      "waiting_overdue": 5
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 10,
       "department": "Department for Digital, Culture, Media and Sport",
       "type": "ordinary",
-      "received_count": 800,
-      "answered_count": 638,
-      "answered_on_time": 442,
-      "waiting_within_allowed_period": 95,
-      "waiting_overdue": 67
+      "received_count": 822,
+      "answered_count": 647,
+      "answered_on_time": 446,
+      "waiting_within_allowed_period": 109,
+      "waiting_overdue": 66
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 60,
       "department": "Department for Education",
       "type": "ordinary",
-      "received_count": 1156,
-      "answered_count": 906,
-      "answered_on_time": 811,
-      "waiting_within_allowed_period": 169,
-      "waiting_overdue": 81
+      "received_count": 1159,
+      "answered_count": 928,
+      "answered_on_time": 833,
+      "waiting_within_allowed_period": 147,
+      "waiting_overdue": 84
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 215,
       "department": "Department for Energy Security and Net Zero",
       "type": "ordinary",
-      "received_count": 681,
-      "answered_count": 582,
-      "answered_on_time": 582,
-      "waiting_within_allowed_period": 99,
+      "received_count": 693,
+      "answered_count": 595,
+      "answered_on_time": 595,
+      "waiting_within_allowed_period": 98,
       "waiting_overdue": 0
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 13,
       "department": "Department for Environment, Food and Rural Affairs",
       "type": "ordinary",
-      "received_count": 1394,
+      "received_count": 1406,
       "answered_count": 1210,
       "answered_on_time": 1095,
-      "waiting_within_allowed_period": 166,
-      "waiting_overdue": 18
+      "waiting_within_allowed_period": 169,
+      "waiting_overdue": 27
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 27,
       "department": "Department for Transport",
       "type": "ordinary",
-      "received_count": 1125,
-      "answered_count": 966,
-      "answered_on_time": 791,
-      "waiting_within_allowed_period": 121,
-      "waiting_overdue": 38
+      "received_count": 1133,
+      "answered_count": 969,
+      "answered_on_time": 794,
+      "waiting_within_allowed_period": 113,
+      "waiting_overdue": 51
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 29,
       "department": "Department for Work and Pensions",
       "type": "ordinary",
-      "received_count": 887,
-      "answered_count": 812,
-      "answered_on_time": 651,
-      "waiting_within_allowed_period": 74,
+      "received_count": 897,
+      "answered_count": 823,
+      "answered_on_time": 662,
+      "waiting_within_allowed_period": 73,
       "waiting_overdue": 1
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 17,
       "department": "Department of Health and Social Care",
       "type": "ordinary",
-      "received_count": 2562,
-      "answered_count": 2309,
-      "answered_on_time": 1860,
-      "waiting_within_allowed_period": 229,
-      "waiting_overdue": 24
+      "received_count": 2581,
+      "answered_count": 2319,
+      "answered_on_time": 1870,
+      "waiting_within_allowed_period": 226,
+      "waiting_overdue": 36
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 208,
       "department": "Foreign, Commonwealth and Development Office",
       "type": "ordinary",
-      "received_count": 872,
+      "received_count": 886,
       "answered_count": 763,
       "answered_on_time": 697,
-      "waiting_within_allowed_period": 109,
-      "waiting_overdue": 0
+      "waiting_within_allowed_period": 120,
+      "waiting_overdue": 3
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 1,
       "department": "Home Office",
       "type": "ordinary",
-      "received_count": 1527,
-      "answered_count": 1270,
-      "answered_on_time": 1050,
-      "waiting_within_allowed_period": 223,
-      "waiting_overdue": 34
+      "received_count": 1541,
+      "answered_count": 1310,
+      "answered_on_time": 1076,
+      "waiting_within_allowed_period": 208,
+      "waiting_overdue": 23
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 34,
       "department": "Leader of the House",
       "type": "ordinary",
@@ -875,144 +875,144 @@
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 11,
       "department": "Ministry of Defence",
       "type": "ordinary",
-      "received_count": 1519,
-      "answered_count": 1252,
-      "answered_on_time": 1120,
-      "waiting_within_allowed_period": 232,
-      "waiting_overdue": 35
+      "received_count": 1545,
+      "answered_count": 1271,
+      "answered_on_time": 1137,
+      "waiting_within_allowed_period": 225,
+      "waiting_overdue": 49
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 7,
       "department": "Ministry of Housing, Communities and Local Government",
       "type": "ordinary",
-      "received_count": 1497,
-      "answered_count": 1253,
-      "answered_on_time": 721,
-      "waiting_within_allowed_period": 149,
-      "waiting_overdue": 95
+      "received_count": 1511,
+      "answered_count": 1307,
+      "answered_on_time": 753,
+      "waiting_within_allowed_period": 114,
+      "waiting_overdue": 90
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 54,
       "department": "Ministry of Justice",
       "type": "ordinary",
-      "received_count": 744,
-      "answered_count": 650,
-      "answered_on_time": 560,
-      "waiting_within_allowed_period": 87,
-      "waiting_overdue": 7
+      "received_count": 750,
+      "answered_count": 656,
+      "answered_on_time": 564,
+      "waiting_within_allowed_period": 89,
+      "waiting_overdue": 5
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 21,
       "department": "Northern Ireland Office",
       "type": "ordinary",
       "received_count": 65,
       "answered_count": 58,
       "answered_on_time": 49,
-      "waiting_within_allowed_period": 5,
-      "waiting_overdue": 2
+      "waiting_within_allowed_period": 3,
+      "waiting_overdue": 4
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 2,
       "department": "Scotland Office",
       "type": "ordinary",
-      "received_count": 33,
-      "answered_count": 27,
-      "answered_on_time": 6,
+      "received_count": 36,
+      "answered_count": 30,
+      "answered_on_time": 8,
       "waiting_within_allowed_period": 5,
       "waiting_overdue": 1
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 14,
       "department": "Treasury",
       "type": "ordinary",
-      "received_count": 1086,
-      "answered_count": 943,
-      "answered_on_time": 915,
-      "waiting_within_allowed_period": 137,
-      "waiting_overdue": 6
+      "received_count": 1097,
+      "answered_count": 961,
+      "answered_on_time": 933,
+      "waiting_within_allowed_period": 125,
+      "waiting_overdue": 11
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 28,
       "department": "Wales Office",
       "type": "ordinary",
-      "received_count": 24,
+      "received_count": 27,
       "answered_count": 24,
       "answered_on_time": 23,
-      "waiting_within_allowed_period": 0,
+      "waiting_within_allowed_period": 3,
       "waiting_overdue": 0
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 31,
       "department": "Women and Equalities",
       "type": "ordinary",
-      "received_count": 114,
-      "answered_count": 43,
+      "received_count": 111,
+      "answered_count": 45,
       "answered_on_time": 11,
-      "waiting_within_allowed_period": 15,
-      "waiting_overdue": 56
+      "waiting_within_allowed_period": 12,
+      "waiting_overdue": 54
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": null,
       "department": "all",
       "type": "priority",
-      "received_count": 4439,
-      "answered_count": 3954,
+      "received_count": 4506,
+      "answered_count": 3993,
       "answered_on_time": 2816,
-      "waiting_within_allowed_period": 285,
-      "waiting_overdue": 200
+      "waiting_within_allowed_period": 352,
+      "waiting_overdue": 161
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 88,
       "department": "Attorney General's Office",
       "type": "priority",
@@ -1025,174 +1025,174 @@
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 53,
       "department": "Cabinet Office",
       "type": "priority",
-      "received_count": 309,
-      "answered_count": 232,
+      "received_count": 313,
+      "answered_count": 257,
       "answered_on_time": 89,
-      "waiting_within_allowed_period": 26,
-      "waiting_overdue": 51
+      "waiting_within_allowed_period": 30,
+      "waiting_overdue": 26
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 220,
       "department": "Department for Business, Innovation, Science and Trade",
       "type": "priority",
-      "received_count": 217,
+      "received_count": 218,
       "answered_count": 200,
       "answered_on_time": 173,
-      "waiting_within_allowed_period": 13,
+      "waiting_within_allowed_period": 14,
       "waiting_overdue": 4
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 10,
       "department": "Department for Digital, Culture, Media and Sport",
       "type": "priority",
-      "received_count": 160,
-      "answered_count": 128,
+      "received_count": 167,
+      "answered_count": 136,
       "answered_on_time": 78,
-      "waiting_within_allowed_period": 16,
-      "waiting_overdue": 16
+      "waiting_within_allowed_period": 23,
+      "waiting_overdue": 8
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 60,
       "department": "Department for Education",
       "type": "priority",
-      "received_count": 247,
+      "received_count": 249,
       "answered_count": 199,
       "answered_on_time": 160,
-      "waiting_within_allowed_period": 23,
+      "waiting_within_allowed_period": 25,
       "waiting_overdue": 25
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 215,
       "department": "Department for Energy Security and Net Zero",
       "type": "priority",
-      "received_count": 181,
+      "received_count": 182,
       "answered_count": 164,
       "answered_on_time": 155,
-      "waiting_within_allowed_period": 17,
+      "waiting_within_allowed_period": 18,
       "waiting_overdue": 0
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 13,
       "department": "Department for Environment, Food and Rural Affairs",
       "type": "priority",
-      "received_count": 336,
+      "received_count": 339,
       "answered_count": 305,
       "answered_on_time": 194,
-      "waiting_within_allowed_period": 24,
+      "waiting_within_allowed_period": 27,
       "waiting_overdue": 7
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 27,
       "department": "Department for Transport",
       "type": "priority",
       "received_count": 411,
-      "answered_count": 362,
+      "answered_count": 364,
       "answered_on_time": 246,
       "waiting_within_allowed_period": 10,
-      "waiting_overdue": 39
+      "waiting_overdue": 37
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 29,
       "department": "Department for Work and Pensions",
       "type": "priority",
-      "received_count": 232,
-      "answered_count": 217,
+      "received_count": 240,
+      "answered_count": 218,
       "answered_on_time": 139,
-      "waiting_within_allowed_period": 12,
-      "waiting_overdue": 3
-    },
-    {
-      "period_type": "rolling",
-      "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
-      "department_id": 17,
-      "department": "Department of Health and Social Care",
-      "type": "priority",
-      "received_count": 490,
-      "answered_count": 455,
-      "answered_on_time": 288,
-      "waiting_within_allowed_period": 21,
-      "waiting_overdue": 14
-    },
-    {
-      "period_type": "rolling",
-      "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
-      "department_id": 208,
-      "department": "Foreign, Commonwealth and Development Office",
-      "type": "priority",
-      "received_count": 194,
-      "answered_count": 186,
-      "answered_on_time": 164,
-      "waiting_within_allowed_period": 6,
+      "waiting_within_allowed_period": 20,
       "waiting_overdue": 2
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
-      "department_id": 1,
-      "department": "Home Office",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
+      "department_id": 17,
+      "department": "Department of Health and Social Care",
       "type": "priority",
-      "received_count": 358,
-      "answered_count": 318,
-      "answered_on_time": 265,
-      "waiting_within_allowed_period": 36,
-      "waiting_overdue": 4
+      "received_count": 496,
+      "answered_count": 457,
+      "answered_on_time": 288,
+      "waiting_within_allowed_period": 27,
+      "waiting_overdue": 12
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
+      "department_id": 208,
+      "department": "Foreign, Commonwealth and Development Office",
+      "type": "priority",
+      "received_count": 196,
+      "answered_count": 186,
+      "answered_on_time": 164,
+      "waiting_within_allowed_period": 8,
+      "waiting_overdue": 2
+    },
+    {
+      "period_type": "rolling",
+      "period": "last_90_days",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
+      "department_id": 1,
+      "department": "Home Office",
+      "type": "priority",
+      "received_count": 370,
+      "answered_count": 319,
+      "answered_on_time": 265,
+      "waiting_within_allowed_period": 48,
+      "waiting_overdue": 3
+    },
+    {
+      "period_type": "rolling",
+      "period": "last_90_days",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 34,
       "department": "Leader of the House",
       "type": "priority",
@@ -1205,54 +1205,54 @@
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 11,
       "department": "Ministry of Defence",
       "type": "priority",
-      "received_count": 290,
+      "received_count": 294,
       "answered_count": 261,
       "answered_on_time": 183,
-      "waiting_within_allowed_period": 17,
+      "waiting_within_allowed_period": 21,
       "waiting_overdue": 12
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 7,
       "department": "Ministry of Housing, Communities and Local Government",
       "type": "priority",
-      "received_count": 301,
+      "received_count": 307,
       "answered_count": 262,
       "answered_on_time": 109,
-      "waiting_within_allowed_period": 25,
+      "waiting_within_allowed_period": 31,
       "waiting_overdue": 14
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 54,
       "department": "Ministry of Justice",
       "type": "priority",
-      "received_count": 252,
+      "received_count": 257,
       "answered_count": 233,
       "answered_on_time": 202,
-      "waiting_within_allowed_period": 17,
+      "waiting_within_allowed_period": 22,
       "waiting_overdue": 2
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 21,
       "department": "Northern Ireland Office",
       "type": "priority",
@@ -1265,9 +1265,9 @@
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 2,
       "department": "Scotland Office",
       "type": "priority",
@@ -1280,24 +1280,24 @@
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 14,
       "department": "Treasury",
       "type": "priority",
-      "received_count": 343,
+      "received_count": 347,
       "answered_count": 326,
       "answered_on_time": 308,
-      "waiting_within_allowed_period": 15,
+      "waiting_within_allowed_period": 19,
       "waiting_overdue": 2
     },
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 28,
       "department": "Wales Office",
       "type": "priority",
@@ -1310,16 +1310,16 @@
     {
       "period_type": "rolling",
       "period": "last_90_days",
-      "period_start": "2026-09-13",
-      "period_end": "2026-12-11",
-      "as_of_date": "2026-12-11",
+      "period_start": "2026-09-14",
+      "period_end": "2026-12-12",
+      "as_of_date": "2026-12-12",
       "department_id": 31,
       "department": "Women and Equalities",
       "type": "priority",
-      "received_count": 22,
+      "received_count": 24,
       "answered_count": 16,
       "answered_on_time": 4,
-      "waiting_within_allowed_period": 1,
+      "waiting_within_allowed_period": 3,
       "waiting_overdue": 5
     }
   ],
@@ -1327,205 +1327,205 @@
     {
       "period": "last_30_days",
       "type": "ordinary",
+      "days_overdue": 0,
+      "answered_count": 0,
+      "pending_count": 93
+    },
+    {
+      "period": "last_30_days",
+      "type": "ordinary",
       "days_overdue": 1,
-      "answered_count": 236,
-      "pending_count": 83
+      "answered_count": 245,
+      "pending_count": 52
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 2,
-      "answered_count": 126,
-      "pending_count": 55
+      "answered_count": 117,
+      "pending_count": 54
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 3,
-      "answered_count": 80,
-      "pending_count": 53
+      "answered_count": 82,
+      "pending_count": 47
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 4,
-      "answered_count": 37,
-      "pending_count": 48
+      "answered_count": 44,
+      "pending_count": 39
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 5,
-      "answered_count": 36,
-      "pending_count": 27
+      "answered_count": 42,
+      "pending_count": 18
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 6,
-      "answered_count": 43,
-      "pending_count": 35
+      "answered_count": 42,
+      "pending_count": 23
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 7,
-      "answered_count": 29,
-      "pending_count": 21
+      "answered_count": 23,
+      "pending_count": 18
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 8,
-      "answered_count": 16,
-      "pending_count": 25
+      "answered_count": 21,
+      "pending_count": 19
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 9,
-      "answered_count": 19,
-      "pending_count": 10
+      "answered_count": 18,
+      "pending_count": 9
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 10,
-      "answered_count": 2,
-      "pending_count": 27
+      "answered_count": 7,
+      "pending_count": 22
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 11,
-      "answered_count": 6,
+      "answered_count": 4,
       "pending_count": 0
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 12,
-      "answered_count": 1,
-      "pending_count": 10
+      "answered_count": 2,
+      "pending_count": 9
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 13,
       "answered_count": 1,
-      "pending_count": 25
+      "pending_count": 24
     },
     {
       "period": "last_30_days",
       "type": "ordinary",
       "days_overdue": 14,
-      "answered_count": 0,
-      "pending_count": 13
-    },
-    {
-      "period": "last_30_days",
-      "type": "ordinary",
-      "days_overdue": 15,
-      "answered_count": 0,
-      "pending_count": 22
+      "answered_count": 1,
+      "pending_count": 12
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 1,
-      "answered_count": 169,
-      "pending_count": 27
+      "answered_count": 160,
+      "pending_count": 21
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 2,
-      "answered_count": 60,
+      "answered_count": 57,
       "pending_count": 10
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 3,
-      "answered_count": 37,
-      "pending_count": 21
+      "answered_count": 42,
+      "pending_count": 12
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 4,
-      "answered_count": 25,
-      "pending_count": 17
+      "answered_count": 27,
+      "pending_count": 15
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 5,
-      "answered_count": 29,
-      "pending_count": 21
+      "answered_count": 28,
+      "pending_count": 20
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 6,
-      "answered_count": 23,
-      "pending_count": 10
+      "answered_count": 28,
+      "pending_count": 5
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 7,
       "answered_count": 15,
-      "pending_count": 18
+      "pending_count": 15
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 8,
-      "answered_count": 4,
-      "pending_count": 9
+      "answered_count": 7,
+      "pending_count": 6
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 9,
-      "answered_count": 6,
-      "pending_count": 9
+      "answered_count": 8,
+      "pending_count": 5
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 10,
-      "answered_count": 3,
-      "pending_count": 5
+      "answered_count": 4,
+      "pending_count": 4
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 11,
-      "answered_count": 6,
-      "pending_count": 5
+      "answered_count": 7,
+      "pending_count": 4
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 12,
-      "answered_count": 5,
+      "answered_count": 4,
       "pending_count": 2
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 13,
-      "answered_count": 4,
+      "answered_count": 3,
       "pending_count": 2
     },
     {
       "period": "last_30_days",
       "type": "priority",
       "days_overdue": 14,
-      "answered_count": 5,
-      "pending_count": 8
+      "answered_count": 1,
+      "pending_count": 7
     },
     {
       "period": "last_30_days",
@@ -1544,72 +1544,79 @@
     {
       "period": "last_90_days",
       "type": "ordinary",
+      "days_overdue": 0,
+      "answered_count": 0,
+      "pending_count": 93
+    },
+    {
+      "period": "last_90_days",
+      "type": "ordinary",
       "days_overdue": 1,
-      "answered_count": 756,
-      "pending_count": 83
+      "answered_count": 787,
+      "pending_count": 52
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 2,
-      "answered_count": 441,
-      "pending_count": 55
+      "answered_count": 442,
+      "pending_count": 54
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 3,
-      "answered_count": 233,
-      "pending_count": 53
+      "answered_count": 239,
+      "pending_count": 47
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 4,
-      "answered_count": 188,
-      "pending_count": 48
+      "answered_count": 197,
+      "pending_count": 39
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 5,
-      "answered_count": 194,
-      "pending_count": 27
+      "answered_count": 203,
+      "pending_count": 18
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 6,
-      "answered_count": 152,
-      "pending_count": 35
+      "answered_count": 164,
+      "pending_count": 23
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 7,
-      "answered_count": 120,
-      "pending_count": 21
+      "answered_count": 123,
+      "pending_count": 18
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 8,
-      "answered_count": 95,
-      "pending_count": 25
+      "answered_count": 101,
+      "pending_count": 19
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 9,
-      "answered_count": 107,
-      "pending_count": 10
+      "answered_count": 108,
+      "pending_count": 9
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 10,
-      "answered_count": 59,
-      "pending_count": 27
+      "answered_count": 64,
+      "pending_count": 22
     },
     {
       "period": "last_90_days",
@@ -1622,29 +1629,29 @@
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 12,
-      "answered_count": 54,
-      "pending_count": 10
+      "answered_count": 55,
+      "pending_count": 9
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 13,
-      "answered_count": 52,
-      "pending_count": 25
+      "answered_count": 53,
+      "pending_count": 24
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 14,
-      "answered_count": 24,
-      "pending_count": 13
+      "answered_count": 25,
+      "pending_count": 12
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 15,
-      "answered_count": 47,
-      "pending_count": 22
+      "answered_count": 51,
+      "pending_count": 18
     },
     {
       "period": "last_90_days",
@@ -1657,8 +1664,8 @@
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 17,
-      "answered_count": 26,
-      "pending_count": 36
+      "answered_count": 28,
+      "pending_count": 34
     },
     {
       "period": "last_90_days",
@@ -1776,8 +1783,8 @@
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 35,
-      "answered_count": 2,
-      "pending_count": 4
+      "answered_count": 3,
+      "pending_count": 3
     },
     {
       "period": "last_90_days",
@@ -1804,22 +1811,22 @@
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 39,
-      "answered_count": 0,
-      "pending_count": 26
+      "answered_count": 2,
+      "pending_count": 24
     },
     {
       "period": "last_90_days",
       "type": "ordinary",
       "days_overdue": 40,
-      "answered_count": 0,
-      "pending_count": 4
+      "answered_count": 1,
+      "pending_count": 3
     },
     {
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 1,
-      "answered_count": 375,
-      "pending_count": 27
+      "answered_count": 381,
+      "pending_count": 21
     },
     {
       "period": "last_90_days",
@@ -1832,64 +1839,64 @@
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 3,
-      "answered_count": 112,
-      "pending_count": 21
+      "answered_count": 121,
+      "pending_count": 12
     },
     {
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 4,
-      "answered_count": 78,
-      "pending_count": 17
+      "answered_count": 80,
+      "pending_count": 15
     },
     {
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 5,
-      "answered_count": 74,
-      "pending_count": 21
+      "answered_count": 75,
+      "pending_count": 20
     },
     {
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 6,
-      "answered_count": 62,
-      "pending_count": 10
+      "answered_count": 67,
+      "pending_count": 5
     },
     {
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 7,
-      "answered_count": 37,
-      "pending_count": 18
+      "answered_count": 40,
+      "pending_count": 15
     },
     {
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 8,
-      "answered_count": 22,
-      "pending_count": 9
+      "answered_count": 25,
+      "pending_count": 6
     },
     {
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 9,
-      "answered_count": 19,
-      "pending_count": 9
+      "answered_count": 23,
+      "pending_count": 5
     },
     {
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 10,
-      "answered_count": 21,
-      "pending_count": 5
+      "answered_count": 22,
+      "pending_count": 4
     },
     {
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 11,
-      "answered_count": 25,
-      "pending_count": 5
+      "answered_count": 26,
+      "pending_count": 4
     },
     {
       "period": "last_90_days",
@@ -1909,8 +1916,8 @@
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 14,
-      "answered_count": 11,
-      "pending_count": 8
+      "answered_count": 12,
+      "pending_count": 7
     },
     {
       "period": "last_90_days",
@@ -1944,8 +1951,8 @@
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 19,
-      "answered_count": 4,
-      "pending_count": 4
+      "answered_count": 6,
+      "pending_count": 2
     },
     {
       "period": "last_90_days",
@@ -2007,8 +2014,8 @@
       "period": "last_90_days",
       "type": "priority",
       "days_overdue": 28,
-      "answered_count": 0,
-      "pending_count": 1
+      "answered_count": 1,
+      "pending_count": 0
     },
     {
       "period": "last_90_days",
@@ -2368,7 +2375,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-09-14",
       "target": "2026-10-16",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 40
     },
     {
@@ -4579,7 +4586,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-10-09",
       "target": "2026-10-19",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 39
     },
     {
@@ -10332,7 +10339,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-10-09",
       "target": "2026-10-19",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 39
     },
     {
@@ -15865,7 +15872,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-10-15",
       "target": "2026-10-23",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 35
     },
     {
@@ -26458,7 +26465,7 @@
       "department": "Department for Business, Innovation, Science and Trade",
       "tabled": "2026-11-10",
       "target": "2026-11-18",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 17
     },
     {
@@ -26810,7 +26817,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-11-10",
       "target": "2026-11-18",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 17
     },
     {
@@ -29681,7 +29688,7 @@
       "department": "Home Office",
       "tabled": "2026-11-12",
       "target": "2026-11-20",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 15
     },
     {
@@ -29846,7 +29853,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-12",
       "target": "2026-11-20",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 15
     },
     {
@@ -30044,7 +30051,7 @@
       "department": "Ministry of Justice",
       "tabled": "2026-11-12",
       "target": "2026-11-20",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 15
     },
     {
@@ -30132,7 +30139,7 @@
       "department": "Department for Business, Innovation, Science and Trade",
       "tabled": "2026-11-12",
       "target": "2026-11-20",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 15
     },
     {
@@ -30528,7 +30535,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-13",
       "target": "2026-11-23",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 14
     },
     {
@@ -31419,7 +31426,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-16",
       "target": "2026-11-24",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 13
     },
     {
@@ -31870,7 +31877,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-11-17",
       "target": "2026-11-25",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 12
     },
     {
@@ -33168,7 +33175,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-18",
       "target": "2026-11-27",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 10
     },
     {
@@ -33201,7 +33208,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-18",
       "target": "2026-11-27",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 10
     },
     {
@@ -33498,7 +33505,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-18",
       "target": "2026-11-27",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 10
     },
     {
@@ -34004,7 +34011,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-19",
       "target": "2026-11-27",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 10
     },
     {
@@ -34081,7 +34088,7 @@
       "department": "Home Office",
       "tabled": "2026-11-19",
       "target": "2026-11-27",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 10
     },
     {
@@ -34675,7 +34682,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-11-20",
       "target": "2026-11-30",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 9
     },
     {
@@ -35038,7 +35045,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-23",
       "target": "2026-12-01",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 8
     },
     {
@@ -35049,7 +35056,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-23",
       "target": "2026-12-01",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 8
     },
     {
@@ -35060,7 +35067,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-23",
       "target": "2026-12-01",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 8
     },
     {
@@ -35071,7 +35078,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-23",
       "target": "2026-12-01",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 8
     },
     {
@@ -35137,7 +35144,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-23",
       "target": "2026-12-01",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 8
     },
     {
@@ -35148,7 +35155,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-23",
       "target": "2026-12-01",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 8
     },
     {
@@ -35566,7 +35573,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-24",
       "target": "2026-12-02",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 7
     },
     {
@@ -35742,7 +35749,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-24",
       "target": "2026-12-02",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 7
     },
     {
@@ -35819,7 +35826,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-24",
       "target": "2026-12-02",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 7
     },
     {
@@ -36402,7 +36409,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-25",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -36501,7 +36508,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-25",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -36622,7 +36629,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-25",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -36710,7 +36717,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-25",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -36919,7 +36926,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-25",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -36930,7 +36937,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-25",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -36963,7 +36970,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-25",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -37040,7 +37047,7 @@
       "department": "Women and Equalities",
       "tabled": "2026-11-25",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -37051,7 +37058,7 @@
       "department": "Department for Business, Innovation, Science and Trade",
       "tabled": "2026-11-25",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -37062,7 +37069,7 @@
       "department": "Women and Equalities",
       "tabled": "2026-11-25",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -37084,7 +37091,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-11-25",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -37095,7 +37102,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-11-25",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -37227,7 +37234,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-26",
       "target": "2026-12-04",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 5
     },
     {
@@ -37238,7 +37245,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-26",
       "target": "2026-12-04",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 5
     },
     {
@@ -37447,7 +37454,7 @@
       "department": "Ministry of Justice",
       "tabled": "2026-11-26",
       "target": "2026-12-04",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 5
     },
     {
@@ -37458,7 +37465,7 @@
       "department": "Scotland Office",
       "tabled": "2026-11-26",
       "target": "2026-12-04",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 5
     },
     {
@@ -37480,7 +37487,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-26",
       "target": "2026-12-04",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 5
     },
     {
@@ -37579,7 +37586,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-26",
       "target": "2026-12-04",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 5
     },
     {
@@ -37590,7 +37597,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-26",
       "target": "2026-12-04",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 5
     },
     {
@@ -37601,7 +37608,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-26",
       "target": "2026-12-04",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 5
     },
     {
@@ -37612,7 +37619,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-26",
       "target": "2026-12-04",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 5
     },
     {
@@ -37678,7 +37685,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-27",
       "target": "2026-12-07",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 4
     },
     {
@@ -37689,7 +37696,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-27",
       "target": "2026-12-07",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 4
     },
     {
@@ -37700,7 +37707,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-27",
       "target": "2026-12-07",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 4
     },
     {
@@ -37843,7 +37850,7 @@
       "department": "Home Office",
       "tabled": "2026-11-27",
       "target": "2026-12-07",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 4
     },
     {
@@ -37997,7 +38004,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-27",
       "target": "2026-12-07",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 4
     },
     {
@@ -38063,7 +38070,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-27",
       "target": "2026-12-07",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 4
     },
     {
@@ -38085,7 +38092,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-27",
       "target": "2026-12-07",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 4
     },
     {
@@ -38393,7 +38400,7 @@
       "department": "Home Office",
       "tabled": "2026-11-27",
       "target": "2026-12-07",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 4
     },
     {
@@ -38404,7 +38411,7 @@
       "department": "Home Office",
       "tabled": "2026-11-27",
       "target": "2026-12-07",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 4
     },
     {
@@ -38657,7 +38664,7 @@
       "department": "Home Office",
       "tabled": "2026-11-30",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -38701,7 +38708,7 @@
       "department": "Home Office",
       "tabled": "2026-11-30",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -38712,7 +38719,7 @@
       "department": "Home Office",
       "tabled": "2026-11-30",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -38734,7 +38741,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-11-30",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -38910,7 +38917,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-30",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -38932,7 +38939,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-30",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -40131,7 +40138,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-01",
       "target": "2026-12-09",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 2
     },
     {
@@ -40340,7 +40347,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40417,7 +40424,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40439,7 +40446,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40450,7 +40457,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40483,7 +40490,7 @@
       "department": "Ministry of Defence",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40516,7 +40523,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40560,7 +40567,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40571,7 +40578,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40615,7 +40622,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40626,7 +40633,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40637,7 +40644,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40670,7 +40677,7 @@
       "department": "Department for Business, Innovation, Science and Trade",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40747,7 +40754,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40769,7 +40776,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40802,7 +40809,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40824,7 +40831,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40835,7 +40842,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40857,7 +40864,7 @@
       "department": "Department for Business, Innovation, Science and Trade",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40868,7 +40875,7 @@
       "department": "Department for Business, Innovation, Science and Trade",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40879,7 +40886,7 @@
       "department": "Ministry of Defence",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40912,7 +40919,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40923,7 +40930,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40945,7 +40952,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40967,7 +40974,7 @@
       "department": "Home Office",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40978,7 +40985,7 @@
       "department": "Home Office",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -40989,7 +40996,7 @@
       "department": "Home Office",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -41000,7 +41007,7 @@
       "department": "Home Office",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -41011,7 +41018,7 @@
       "department": "Home Office",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -41022,7 +41029,7 @@
       "department": "Home Office",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -41154,7 +41161,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -41165,7 +41172,7 @@
       "department": "Ministry of Housing, Communities and Local Government",
       "tabled": "2026-12-02",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -41189,6 +41196,1029 @@
       "target": "2026-12-10",
       "answered": null,
       "days_overdue": 1
+    },
+    {
+      "id": 1967738,
+      "uin": "49626",
+      "text": "To ask the Secretary of State for Defence, what assessment his Department has made of the levels of dental disease among armed forces personnel compared with the general population; and what steps his Department is taking to support the oral health of ser",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967739,
+      "uin": "49627",
+      "text": "To ask the Secretary of State for Defence, what steps his Department is taking to explore pharmaceutical early interventions for osteoarthritis.",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967740,
+      "uin": "49628",
+      "text": "To ask the Secretary of State for Health and Social Care, what steps she is taking to ensure that patients diagnosed with a health conditions or disability are told by NHS services that they may be eligible for Personal Independence Payment.",
+      "type": "ordinary",
+      "department": "Department of Health and Social Care",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967741,
+      "uin": "49629",
+      "text": "To ask the Secretary of State for Defence, what steps his Department is taking to investigate pharmaceutical agents able to improve post-operative recovery speed.",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967742,
+      "uin": "49630",
+      "text": "To ask the Secretary of State for Defence, how much funding his Department is allocating to investigate pharmaceutical agents able to improve post-operative recovery speed in each of the financial years (a) 2026-27, (b) 2027-28, (c) 2028-29, (d) 2029-30 a",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967743,
+      "uin": "49631",
+      "text": "To ask the Secretary of State for Defence, how much funding his Department is allocating to explore pharmaceutical early interventions for osteoarthritis in each of the financial years (a) 2026-27, (b) 2027-28, (c) 2028-29, (d) 2029-30 and (e) 2030-31.",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967745,
+      "uin": "49633",
+      "text": "To ask the Secretary of State for Defence, with reference to FMedOpC25, what his Department is doing to modernise the medical entry standard and associated processes.",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967746,
+      "uin": "49634",
+      "text": "To ask the Secretary of State for Defence, whether his Department is taking steps to adopt genomics to optimise through-career health.",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967749,
+      "uin": "49637",
+      "text": "To ask the Secretary of State for Defence, how much funding his Department is allocating to the adoption of genomics in each of the financial years (a) 2026-27, (b) 2027-28, (c) 2028-29, (d) 2029-30 and (e) 2030-31.",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967754,
+      "uin": "49642",
+      "text": "To ask the Secretary of State for Defence, whether his Department intends to roll out pharmacogenetic profiling of entrants to Phase I training.",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967763,
+      "uin": "49651",
+      "text": "To ask the Secretary of State for Environment, Food and Rural Affairs, whether functions of Natural England are being considered for (a) abolition, (b) devolution as part of the Government's review of arm's-length bodies.",
+      "type": "ordinary",
+      "department": "Department for Environment, Food and Rural Affairs",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967765,
+      "uin": "49653",
+      "text": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential impact of changes to Natural England's structure on the delivery of statutory nature targets under the Environment Act 2021.",
+      "type": "ordinary",
+      "department": "Department for Environment, Food and Rural Affairs",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967777,
+      "uin": "49578",
+      "text": "To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the Northern Ireland publication, Regulation (EU) 2026/471 amending Regulations (EU) No 1308/2013, (EU) No 251/2014 and (EU) 2021/2115 as regards certain market rules",
+      "type": "ordinary",
+      "department": "Department for Environment, Food and Rural Affairs",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967779,
+      "uin": "49580",
+      "text": "To ask the Minister for the Cabinet Office, what steps has the department taken to plan for the changing climate, including forecasting for any increased costs.",
+      "type": "ordinary",
+      "department": "Cabinet Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967781,
+      "uin": "49582",
+      "text": "To ask the Secretary of State for Scotland, what steps has the department taken to plan for the changing climate, including forecasting for any increased costs.",
+      "type": "ordinary",
+      "department": "Scotland Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967784,
+      "uin": "49585",
+      "text": "To ask the Secretary of State for Northern Ireland, what steps his Department has taken to plan for the changing climate, including forecasting for any increased costs.",
+      "type": "ordinary",
+      "department": "Northern Ireland Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967785,
+      "uin": "49586",
+      "text": "To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department has taken to plan for the changing climate, including forecasting for any increased costs.",
+      "type": "ordinary",
+      "department": "Department for Digital, Culture, Media and Sport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967789,
+      "uin": "49590",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, what steps her Department has taken to plan for the changing climate, including forecasting for any increased costs.",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967793,
+      "uin": "49594",
+      "text": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department has taken to plan for the changing climate, including forecasting for any increased costs.",
+      "type": "ordinary",
+      "department": "Department for Environment, Food and Rural Affairs",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967794,
+      "uin": "49595",
+      "text": "To ask the Secretary of State for the Home Department, what steps her Department has taken to plan for the changing climate, including forecasting for any increased costs.",
+      "type": "ordinary",
+      "department": "Home Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967795,
+      "uin": "49596",
+      "text": "To ask the Secretary of State for Transport, what steps her Department has taken to plan for the changing climate, including forecasting for any increased costs.",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967800,
+      "uin": "49601",
+      "text": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps his Department has taken to plan for the changing climate, including forecasting for any increased costs.",
+      "type": "ordinary",
+      "department": "Foreign, Commonwealth and Development Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967802,
+      "uin": "49603",
+      "text": "To ask the Chancellor of the Exchequer, what assessment he has made of the outcomes of HMRC's proof of value trial of Managed Service Providers for the (a) Online Services Helpdesk and (b) PAYE helplines.",
+      "type": "ordinary",
+      "department": "Treasury",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967803,
+      "uin": "49604",
+      "text": "To ask the Chancellor of the Exchequer, what assessment he has made of the comparative rates of staff attrition among staff employed by Managed Service Providers and directly employed HMRC staff working on the (a) Online Services Helpdesk and (b) PAYE hel",
+      "type": "ordinary",
+      "department": "Treasury",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967806,
+      "uin": "49607",
+      "text": "To ask the Chancellor of the Exchequer, what proportion of calls answered on HMRC's (a) Online Services Helpdesk and (b) PAYE helplines were handled by Managed Service Providers in each month since the commencement of the proof of value trial.",
+      "type": "ordinary",
+      "department": "Treasury",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967807,
+      "uin": "49608",
+      "text": "To ask the Secretary of State for Education, what assessment she has made of the level of understanding of schools of the term clear and accessible in terms of written information for parents.",
+      "type": "ordinary",
+      "department": "Department for Education",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967812,
+      "uin": "49613",
+      "text": "To ask the Secretary of State for Defence, if he will set out data on Regular Force by (a) Service and (b) Medical Deployability Standards for which the latest data is available.",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967813,
+      "uin": "49614",
+      "text": "To ask the Chancellor of the Exchequer, what assessment he has made of comparative levels of customer satisfaction with services provided by Managed Service Providers and directly employed HMRC staff on the (a) Online Services Helpdesk and (b) PAYE helpli",
+      "type": "ordinary",
+      "department": "Treasury",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967815,
+      "uin": "49616",
+      "text": "To ask the Secretary of State for Defence, if he will set out data on Regular Force by (a) Service and (b) personnel declared dentally unfit for which the latest data is available.",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967817,
+      "uin": "49618",
+      "text": "To ask the Secretary of State for Education, what estimate she has made of when the first pupils will begin studying their GCSE in British Sign Language.",
+      "type": "ordinary",
+      "department": "Department for Education",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967818,
+      "uin": "49619",
+      "text": "To ask the Chancellor of the Exchequer, how the findings of HMRC's quarterly evaluations of its Managed Service Provider proof of value trial in relation to operational flexibility have informed its decision to pursue a five-year commercial contract for c",
+      "type": "ordinary",
+      "department": "Treasury",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967838,
+      "uin": "49539",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the Answer of 15 October 2026, to Question 29558, on Anti-Muslim Hostility, which organisations her Department has had discussions with to date on the new published d",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967843,
+      "uin": "49544",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, for what reason responsibility for the operation of Section 106 Affordable Housing Clearing Service has transferred from Homes England to her Department; and whether there will b",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967846,
+      "uin": "49547",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, with reference to the HM Treasury's guidance entitled High Value Council Tax Surcharge, updated on 28 October 2026, what is the timetable for producing the new burdens assessment",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967852,
+      "uin": "49553",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, what advice she has given to billing authorities on publicity on business rate refunds for transitional relief.",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967861,
+      "uin": "49562",
+      "text": "To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 1 December 2026, to Question 46083, on Food: UK Trade with EU, what assessment has been made of the adequacy of the compliance of the £5.1 billion statistic w",
+      "type": "ordinary",
+      "department": "Department for Environment, Food and Rural Affairs",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967865,
+      "uin": "49566",
+      "text": "To ask the Secretary of State for the Home Department, pursuant to the answer of 23 October 2026 to Question 30514 on Candidates and Electoral Register: Commonwealth, when (a) asylum seekers and (b) refugees gain limited leave to remain, such that a Commo",
+      "type": "ordinary",
+      "department": "Home Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967872,
+      "uin": "49573",
+      "text": "To ask the Secretary of State for Environment, Food and Rural Affairs, Pursuant to the answer of 17 November 2026, to Question 41143, on Wines: Regulation, whether wine regulation in Northern Ireland is subject to EU law through the Windsor Framework.",
+      "type": "ordinary",
+      "department": "Department for Environment, Food and Rural Affairs",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967874,
+      "uin": "49575",
+      "text": "To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 1 December 2026, to Question 45568, in Food: Flavourings, and of 2 December 2026, to Question HL5701, on Meat Products: Additives, what assessment she has mad",
+      "type": "ordinary",
+      "department": "Department for Environment, Food and Rural Affairs",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967878,
+      "uin": "49479",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer of 26 November 2026, to Question 38213, on No10 North: Civil Servants, whether such MHCLG staff who have been seconded to No10 North, who were based in Lon",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967881,
+      "uin": "49482",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer of 15 October 2026, to Question 32548, on Parish and Town Councils: Council tax, whether she has made an estimate of the likely increase in council tax in ",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967884,
+      "uin": "49485",
+      "text": "To ask the Secretary of State for Defence, pursuant to the answer of 30 November 2026, to question 40043 on Armed Forces: Housing, what progress has he made in bringing the 47 SLA units deemed to have fallen below the Defence Minimum Standard in Huntingdo",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967897,
+      "uin": "49498",
+      "text": "To ask the Secretary of State for Education, what data her Department collects on 17 and 18 year olds with assessed personal care needs.",
+      "type": "ordinary",
+      "department": "Department for Education",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967909,
+      "uin": "49510",
+      "text": "To ask the Secretary of State for Health and Social Care, what capital investment is planned for Bradford Royal Infirmary in each of the next five financial years.",
+      "type": "ordinary",
+      "department": "Department of Health and Social Care",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967910,
+      "uin": "49511",
+      "text": "To ask the Secretary of State for Health and Social Care, what information her Department holds on how many attendances there were at Bradford Royal Infirmary’s Accident and Emergency department in each month since January 2024.",
+      "type": "ordinary",
+      "department": "Department of Health and Social Care",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967940,
+      "uin": "49441",
+      "text": "To ask the Secretary of State for Transport, whether she will publish a UK aviation strategy before the House is asked to approve the Heathrow Expansion National Policy Statement.",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967941,
+      "uin": "49442",
+      "text": "To ask the Secretary of State for Transport, what assessment she has made of the potential implications for her polices of her Department's estimate on the net present value of Heathrow expansion.",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967954,
+      "uin": "49455",
+      "text": "To ask the Secretary of State for Transport, what assessment her Department has made of the potential impact of long equipment replacement cycles and safety certification requirements on priority migration to post-quantum cryptography in transport; and wh",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967960,
+      "uin": "49461",
+      "text": "To ask the Secretary of State for Northern Ireland, what oversight mechanisms are in place to ensure that the Northern Ireland Veterans Commissioner's Office complies with its governance and statutory responsibilities.",
+      "type": "ordinary",
+      "department": "Northern Ireland Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967961,
+      "uin": "49462",
+      "text": "To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department is taking to support bathing waters classified as sufficient to achieve good and excellent classification in (a) Southport constituency and (b) near Southport",
+      "type": "ordinary",
+      "department": "Department for Environment, Food and Rural Affairs",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967968,
+      "uin": "49469",
+      "text": "To ask the Secretary of State for Transport, how many full-time equivalent maintenance staff were directly employed by Network Rail in each financial year since 2019-20.",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967969,
+      "uin": "49470",
+      "text": "To ask the Secretary of State for Transport, how much Network Rail has spent on agency staff undertaking maintenance work in each financial year since 2019-20.",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967971,
+      "uin": "49472",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, whether she has had discussions with the British Muslim Trust on the use of the funds from the Combatting Hate Against Muslims Fund.",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967973,
+      "uin": "49474",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, whether the banding and full address of each dwelling liable for the council tax surcharge will be published online on gov.uk.",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967974,
+      "uin": "49475",
+      "text": "To ask the Secretary of State for Transport, with reference to the Office of Rail and Road's Review of Network Rail's Delivery Plan update (RF11) – Financial year 2026, published on 15 July 2026, what assessment she has made of the value for money of Netw",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967976,
+      "uin": "49377",
+      "text": "To ask the Minister for the Cabinet Office, pursuant to the Answer of 23 November 2026 to Question 42156, what steps her Department is taking to ensure its creative agency achieves competitive rates when sub-contracting social media content creators.",
+      "type": "ordinary",
+      "department": "Cabinet Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967977,
+      "uin": "49378",
+      "text": "To ask the Minister for the Cabinet Office, pursuant to the Answer of 23 November 2026 to Question 42156, whether her Department requires its creative agency to verify that paid influencers comply with Advertising Standards Authority disclosure rules on g",
+      "type": "ordinary",
+      "department": "Cabinet Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967978,
+      "uin": "49379",
+      "text": "To ask the Minister for the Cabinet Office, pursuant to the Answer of 23 November 2026 to Question 42156, what assessment her Department has made of the return on taxpayer investment from influencer marketing campaigns managed through its creative agency.",
+      "type": "ordinary",
+      "department": "Cabinet Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967979,
+      "uin": "49380",
+      "text": "To ask the Minister for the Cabinet Office, pursuant to the Answer of 23 November 2026 to Question 42156, whether her Department retains final sign-off over the selection of individual content creators before public funds are committed by its creative age",
+      "type": "ordinary",
+      "department": "Cabinet Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967983,
+      "uin": "49384",
+      "text": "To ask the Secretary of State for Health and Social Care, what capital funding routes are available to Bradford Teaching Hospitals NHS Foundation Trust for the development of a new or substantially rebuilt Accident and Emergency department.",
+      "type": "ordinary",
+      "department": "Department of Health and Social Care",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967984,
+      "uin": "49385",
+      "text": "To ask the Secretary of State for Health and Social Care, if her Department will provide funding for Bradford Teaching Hospitals NHS Foundation Trust to develop an options appraisal and business case for a new Accident and Emergency department.",
+      "type": "ordinary",
+      "department": "Department of Health and Social Care",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967985,
+      "uin": "49386",
+      "text": "To ask the Secretary of State for Health and Social Care, whether she has made an assessment of the adequacy of the present Accident and Emergency facilities at Bradford Royal Infirmary for meeting current and projected demand.",
+      "type": "ordinary",
+      "department": "Department of Health and Social Care",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967987,
+      "uin": "49388",
+      "text": "To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the impact of the size and condition of Bradford Royal Infirmary’s Accident and Emergency department on patient care.",
+      "type": "ordinary",
+      "department": "Department of Health and Social Care",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967989,
+      "uin": "49390",
+      "text": "To ask the Secretary of State for Health and Social Care, what additional support will be made available to Bradford Teaching Hospitals NHS Foundation Trust to manage urgent and emergency care pressures during winter 2026-27.",
+      "type": "ordinary",
+      "department": "Department of Health and Social Care",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967991,
+      "uin": "49392",
+      "text": "To ask the Secretary of State for Health and Social Care, whether her Department has reviewed the previous proposal for the redevelopment of Bradford Royal Infirmary.",
+      "type": "ordinary",
+      "department": "Department of Health and Social Care",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967992,
+      "uin": "49393",
+      "text": "To ask the Secretary of State for Health and Social Care, what assessment his Department has made of the potential impact of the age and condition of buildings at Bradford Royal Infirmary on the delivery of NHS services.",
+      "type": "ordinary",
+      "department": "Department of Health and Social Care",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967996,
+      "uin": "49397",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer of 16 November 2026, to Question 31726, on Independent Review into Civil Unrest in Leicester, on what date was the panel’s review document provided to spec",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1967997,
+      "uin": "49398",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, for what reason VAT was not applied to her Department's calculations on the cost of a 5% levy on the increased cost of overnight accommodation.",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968000,
+      "uin": "49401",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer of 16 November 2026, to Question 41600, on Anti-Muslim Hostility: Demonstrations, what discussions her Department has had with the College of Policing on h",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968013,
+      "uin": "49414",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, with which organisations her Department has a policy of non-engagement.",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968044,
+      "uin": "49344",
+      "text": "To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to improve access to youth services, sporting activities and cultural opportunities for young people living in coastal communities, in the context of ",
+      "type": "ordinary",
+      "department": "Department for Digital, Culture, Media and Sport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968057,
+      "uin": "49357",
+      "text": "To ask the Secretary of State for Transport, if she will make an estimate of the cost of relocating the Lakeside Energy from Waste Facility in Colnbrook as a result of Heathrow expansion.",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968058,
+      "uin": "49358",
+      "text": "To ask the Secretary of State for Transport, what discussions she has had with Heathrow Airport Ltd regarding the relocation of Lakeside Energy from Waste as a result of Heathrow expansion.",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968063,
+      "uin": "49363",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment her Department has made of the pressures on local authorities with high rates of weekly household destitution, including Leicester, when managing homelessness and",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968064,
+      "uin": "49364",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, what steps her Department is taking to ensure statutory standards are met in temporary and shared accommodation used by destitute households.",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968065,
+      "uin": "49365",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, what steps her Department is taking to tackle unlawful subletting and poor physical conditions in houses of multiple occupation.",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968069,
+      "uin": "49369",
+      "text": "To ask the Secretary of State for Housing, Communities and Local Government, what assessment her Department has made of the potential impact of individuals with no recourse to public funds presenting as destitute on local authorities' finances.",
+      "type": "ordinary",
+      "department": "Ministry of Housing, Communities and Local Government",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968073,
+      "uin": "49373",
+      "text": "To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the potential impact of persistent destitution on mental health and local health service demand in high-need areas such as Leicester.",
+      "type": "ordinary",
+      "department": "Department of Health and Social Care",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968076,
+      "uin": "49276",
+      "text": "To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the potential impact of EU alignment under the Sanitary and Phytosanitary (SPS) Agreement on organic egg producers, in the context of convent",
+      "type": "ordinary",
+      "department": "Department for Environment, Food and Rural Affairs",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968078,
+      "uin": "49278",
+      "text": "To ask the Secretary of State for Health and Social Care, what percentage of births at NHS maternity units in England were Born Before Arrival during the past three years.",
+      "type": "ordinary",
+      "department": "Department of Health and Social Care",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968095,
+      "uin": "49295",
+      "text": "To ask the Secretary of State for Defence, with reference to the press release entitled £142 million Navy investment strengthens UK security and British jobs, published on 24 November 2026, how many REMUS 620 Unmanned Underwater Vehicles the Royal Navy wi",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968096,
+      "uin": "49296",
+      "text": "To ask the Secretary of State for Defence, with reference to the press release entitled £142 million Navy investment strengthens UK security and British jobs, published on 24 November 2026, what is the expected timetable for the delivery and operational d",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968097,
+      "uin": "49297",
+      "text": "To ask the Secretary of State for Defence, with reference to the press release entitled £142 million Navy investment strengthens UK security and British jobs, published on 24 November 2026, how many jobs in the UK are expected to be created through the co",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968103,
+      "uin": "49303",
+      "text": "To ask the Secretary of State for Transport, if she will make it her policy to fund Wellington and Cullompton stations fully; and if she will publish an opening date for those stations.",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968104,
+      "uin": "49304",
+      "text": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, how has the funding for Innovate Ukraine been reallocated.",
+      "type": "ordinary",
+      "department": "Foreign, Commonwealth and Development Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968116,
+      "uin": "49316",
+      "text": "To ask the Secretary of State for Defence, when he plans to begin retirement of the the first Tranche 3 Typhoons.",
+      "type": "ordinary",
+      "department": "Ministry of Defence",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968120,
+      "uin": "49320",
+      "text": "To ask the Secretary of State for Digital, Culture, Media and Sport, what is her assessment of (a) the risks of in-game gifting and spending on online gaming for children and (b) whether this functionality should be restricted for under 16s.",
+      "type": "ordinary",
+      "department": "Department for Digital, Culture, Media and Sport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968133,
+      "uin": "49237",
+      "text": "To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he discussed regulating EU roaming mobile charges as part of the EU reset deal.",
+      "type": "ordinary",
+      "department": "Foreign, Commonwealth and Development Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968148,
+      "uin": "49252",
+      "text": "To ask the Secretary of State for Transport, how many UK ports are designated as critical national infrastructure.",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968149,
+      "uin": "49253",
+      "text": "To ask the Secretary of State for Transport, how many resilience exercises involving major UK ports were conducted during 2025.",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968150,
+      "uin": "49254",
+      "text": "To ask the Secretary of State for Transport, how many resilience exercises involving airports were conducted during 2025.",
+      "type": "ordinary",
+      "department": "Department for Transport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968151,
+      "uin": "49255",
+      "text": "To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the adequacy of the resilience of UK telecommunications infrastructure to prolonged power outages.",
+      "type": "ordinary",
+      "department": "Department for Digital, Culture, Media and Sport",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
+    },
+    {
+      "id": 1968168,
+      "uin": "49272",
+      "text": "To ask the Secretary of State for the Home Department, what evidence, beyond findings from periodic inspections, the Animals in Science Regulation Unit uses to determine that a licensed animal breeding establishment presents a low risk of non-compliance; ",
+      "type": "ordinary",
+      "department": "Home Office",
+      "tabled": "2026-12-03",
+      "target": "2026-12-11",
+      "answered": null,
+      "days_overdue": 0
     },
     {
       "id": 1942226,
@@ -47050,7 +48080,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-10-29",
       "target": "2026-11-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 28
     },
     {
@@ -49525,7 +50555,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-11",
       "target": "2026-11-16",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 19
     },
     {
@@ -49547,7 +50577,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-11",
       "target": "2026-11-16",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 19
     },
     {
@@ -50867,7 +51897,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-17",
       "target": "2026-11-23",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 14
     },
     {
@@ -51780,7 +52810,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-23",
       "target": "2026-11-26",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 11
     },
     {
@@ -52044,7 +53074,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-24",
       "target": "2026-11-27",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 10
     },
     {
@@ -52099,7 +53129,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-11-24",
       "target": "2026-11-30",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 9
     },
     {
@@ -52110,7 +53140,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-11-24",
       "target": "2026-11-30",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 9
     },
     {
@@ -52286,7 +53316,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-25",
       "target": "2026-11-30",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 9
     },
     {
@@ -52594,7 +53624,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-25",
       "target": "2026-11-30",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 9
     },
     {
@@ -52935,7 +53965,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-26",
       "target": "2026-12-01",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 8
     },
     {
@@ -53243,7 +54273,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-26",
       "target": "2026-12-01",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 8
     },
     {
@@ -53254,7 +54284,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-26",
       "target": "2026-12-01",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 8
     },
     {
@@ -53419,7 +54449,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-27",
       "target": "2026-12-02",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 7
     },
     {
@@ -53518,7 +54548,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-27",
       "target": "2026-12-02",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 7
     },
     {
@@ -53529,7 +54559,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-27",
       "target": "2026-12-02",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 7
     },
     {
@@ -53749,7 +54779,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-30",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -53760,7 +54790,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-30",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -53771,7 +54801,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-30",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -53782,7 +54812,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-30",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -53837,7 +54867,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-30",
       "target": "2026-12-03",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 6
     },
     {
@@ -53958,7 +54988,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-11-30",
       "target": "2026-12-07",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 4
     },
     {
@@ -54299,7 +55329,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-12-01",
       "target": "2026-12-04",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 5
     },
     {
@@ -54926,7 +55956,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-12-02",
       "target": "2026-12-07",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 4
     },
     {
@@ -55069,7 +56099,7 @@
       "department": "Home Office",
       "tabled": "2026-12-03",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -55113,7 +56143,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-12-03",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -55124,7 +56154,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-12-03",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -55157,7 +56187,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-12-03",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -55168,7 +56198,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-12-03",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -55355,7 +56385,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-12-03",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -55366,7 +56396,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-12-03",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -55377,7 +56407,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-12-03",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -55388,7 +56418,7 @@
       "department": "Department for Digital, Culture, Media and Sport",
       "tabled": "2026-12-03",
       "target": "2026-12-08",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 3
     },
     {
@@ -55421,7 +56451,7 @@
       "department": "Department for Transport",
       "tabled": "2026-12-03",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -55432,7 +56462,7 @@
       "department": "Department for Transport",
       "tabled": "2026-12-03",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -55685,7 +56715,7 @@
       "department": "Department of Health and Social Care",
       "tabled": "2026-12-07",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -55696,7 +56726,7 @@
       "department": "Department of Health and Social Care",
       "tabled": "2026-12-07",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -55850,7 +56880,7 @@
       "department": "Cabinet Office",
       "tabled": "2026-12-07",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
@@ -55872,7 +56902,7 @@
       "department": "Department for Work and Pensions",
       "tabled": "2026-12-07",
       "target": "2026-12-10",
-      "answered": null,
+      "answered": "2026-12-11",
       "days_overdue": 1
     },
     {
